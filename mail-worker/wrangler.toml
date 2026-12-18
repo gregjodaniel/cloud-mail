@@ -57,3 +57,13 @@ new_sqlite_classes = ["MailHub"]
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
+
+# Production bindings for mail.glqjo.com (declared so redeploys keep them)
+[[d1_databases]]
+binding = "db"
+database_name = "cloudmail"
+database_id = "e11b754c-eea9-4dfe-9663-ff0b4d2f3d7b"
+
+[[kv_namespaces]]
+binding = "kv"
+id = "be61ea53151945288ee68bbe2fdc2c54"
